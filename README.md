@@ -65,7 +65,7 @@ WHERE job_title_short = 'Data Analyst'
 ORDER BY salary_year_avg DESC
 LIMIT 10;
 ```
-![Top Paying Roles](assets\1_top_paying_roles.png)
+![Top Paying Roles](assets/1_top_paying_roles.png)
 
 
 ### 2️⃣ Skills for Top-Paying Jobs  
@@ -112,7 +112,7 @@ ORDER BY salary_year_avg DESC;
 | Pandas     | 2     |
 | Excel      | 2     |
 
-![Top Paying Roles](assets\2_top_paying_roles_skills.png)
+![Top Paying Roles](assets/2_top_paying_roles_skills.png)
 
 
 ### 3️⃣ In-Demand Skills for Data Analysts  
@@ -238,13 +238,13 @@ LIMIT 25;
 
 Skills with the best balance of demand and salary
 
-# 🧩 What I Learned
+## 🧩 What I Learned
 
 - **Complex SQL Queries** → Mastered joins, CTEs, and subqueries.  
 - **Data Aggregation** → Used COUNT, AVG, GROUP BY for summaries.  
 - **Analytical Thinking** → Translated business questions into SQL-driven insights.  
 
-# 📌 Conclusions
+## 📌 Conclusions
 
 - **Top-Paying Jobs** → Remote data analyst salaries range up to $650,000.  
 - **Skills for Top Jobs** → SQL is critical, followed by Python and Tableau.  
@@ -252,7 +252,7 @@ Skills with the best balance of demand and salary
 - **High-Salary Skills** → Big Data, ML, and cloud tools command the top salaries.  
 - **Optimal Skills** → SQL balances high demand and strong salary, making it the most valuable skill to learn.  
 
-# 🚀 Closing Thoughts
+## 🚀 Closing Thoughts
 
 This project was a chance to showcase my SQL skills while exploring the data analyst job market.  
 
